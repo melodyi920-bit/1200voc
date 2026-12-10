@@ -237,7 +237,7 @@ const BOOKS=[{b:1,t:'第一冊',g:'七年級上'},{b:2,t:'第二冊',g:'七年�
 const POS={n:'名詞',v:'動詞',adj:'形容詞',adv:'副詞',aux:'助動詞',pron:'代名詞',prep:'介系詞',conj:'連接詞',art:'冠詞',int:'感嘆詞'};
 const PASS=0.8,KEY='vocab78-hanlin-v1';
 // 老師後台：把 Google Apps Script 部署後的網址貼在下面（見「後台設定說明」）。留空＝只存在這台裝置。
-const SYNC_URL='';
+const SYNC_URL='https://script.google.com/macros/s/AKfycbzGLB9If87-_y1zNrhuGmG3icO1aYGmuLx83ZO_gK6ITVRFf6phqs9lmmdHezJMFfGITQ/exec';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
